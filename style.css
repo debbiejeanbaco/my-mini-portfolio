@@ -17,7 +17,6 @@
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
-
 /* =================================
    DEBBIE JEAN'S NEW PORTFOLIO SECTIONS
 ================================= */
@@ -828,10 +827,9 @@ body.magic-on .contact-section {
     position: fixed;
     z-index: 504;
     top: 14%;
-    left: 50%;
-    transform: translateX(-50%);
-    width: min(290px, 75%);
-    padding: 15px;
+    left: 4%;
+    width: min(290px, 42%);
+    padding: 17px;
     text-align: center;
     border: 1px solid #ffffffdd;
     border-radius: 23px;
@@ -839,14 +837,7 @@ body.magic-on .contact-section {
     backdrop-filter: blur(12px);
     box-shadow: 0 10px 35px #c85b8b20;
     pointer-events: none;
-    opacity: 1;
-    visibility: visible;
-    transition: opacity .8s ease, visibility .8s ease;
-}
-
-.magic-greeting.is-hidden {
-    opacity: 0;
-    visibility: hidden;
+    animation: greetingFloat 5s ease-in-out infinite;
 }
 
 .magic-greeting span {
@@ -859,7 +850,7 @@ body.magic-on .contact-section {
 .magic-greeting h2 {
     font-family: 'Great Vibes', cursive;
     color: var(--pink-dark);
-    font-size: 29px;
+    font-size: 32px;
     margin: 8px 0;
 }
 
@@ -869,17 +860,21 @@ body.magic-on .contact-section {
     line-height: 1.6;
 }
 
-/* SMALL SIDE MUSIC CONTROLS */
+@keyframes greetingFloat {
+    50% { transform: translateY(-9px); }
+}
+
+/* MUSIC CONTROLS */
 
 .magic-controls {
     position: fixed;
     z-index: 510;
     top: 14%;
-    right: 3%;
-    width: 135px;
-    padding: 11px;
+    right: 4%;
+    width: 195px;
+    padding: 17px;
     border: 1px solid white;
-    border-radius: 17px;
+    border-radius: 22px;
     background: #fff8f2ed;
     backdrop-filter: blur(12px);
     box-shadow: 0 10px 30px #c85b8b20;
@@ -889,19 +884,19 @@ body.magic-on .contact-section {
 .magic-controls h3 {
     color: var(--pink-dark);
     font-family: 'Playfair Display', serif;
-    font-size: 11px;
+    font-size: 14px;
     text-align: center;
-    margin-bottom: 9px;
+    margin-bottom: 15px;
 }
 
 .control-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 6px;
+    gap: 8px;
     color: var(--ink);
-    font-size: 9px;
-    margin-bottom: 8px;
+    font-size: 11px;
+    margin-bottom: 12px;
 }
 
 .control-row input {
@@ -911,12 +906,12 @@ body.magic-on .contact-section {
 .volume-control {
     display: block;
     color: var(--ink);
-    font-size: 9px;
+    font-size: 11px;
 }
 
 .volume-control span {
     display: block;
-    margin-bottom: 6px;
+    margin-bottom: 8px;
 }
 
 .volume-control input {
@@ -1059,15 +1054,11 @@ body.magic-on .contact-section {
         padding: 20px;
     }
 
-    /* WELCOME MESSAGE ON MOBILE */
-
     .magic-greeting {
-        top: 12%;
-        left: 50%;
-        transform: translateX(-50%);
-        width: 65%;
-        max-width: 260px;
-        padding: 12px;
+        top: 4%;
+        left: 3%;
+        width: 54%;
+        padding: 10px;
     }
 
     .magic-greeting h2 {
@@ -1078,25 +1069,22 @@ body.magic-on .contact-section {
         font-size: 10px;
     }
 
-    /* SMALL SIDE CONTROLS ON MOBILE */
-
     .magic-controls {
         top: auto;
-        right: 10px;
-        bottom: 13%;
-        width: 115px;
-        padding: 8px;
-        transform: none;
+        right: 3%;
+        bottom: 12%;
+        width: 145px;
+        padding: 10px;
     }
 
     .magic-controls h3 {
-        font-size: 10px;
-        margin-bottom: 7px;
+        font-size: 11px;
+        margin-bottom: 9px;
     }
 
     .control-row,
     .volume-control {
-        font-size: 9px;
+        font-size: 10px;
     }
 
     .fairy-character {
@@ -1123,7 +1111,8 @@ body.magic-on .contact-section {
     .fairy-character,
     .fairy-image,
     .fairy-dust span,
-    .butterfly {
+    .butterfly,
+    .magic-greeting {
         animation-duration: 30s !important;
     }
 }
