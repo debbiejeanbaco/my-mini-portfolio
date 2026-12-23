@@ -16,6 +16,145 @@
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
+/* =================================
+   DEBBIE JEAN'S NEW PORTFOLIO SECTIONS
+================================= */
+
+#hobbies,
+#creative,
+#contact {
+    text-align: center;
+}
+
+#hobbies .cards,
+#contact .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 35px;
+}
+
+#hobbies .card,
+#creative .about-panel,
+#contact .card {
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px solid rgba(232, 151, 185, 0.35);
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 8px 25px rgba(205, 120, 155, 0.10);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#hobbies .card:hover,
+#contact .card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 30px rgba(205, 120, 155, 0.18);
+}
+
+#hobbies .card-symbol,
+#contact .card-symbol {
+    font-size: 32px;
+    color: #d879a4;
+    margin-bottom: 15px;
+}
+
+#hobbies .card h3,
+#contact .card h3 {
+    color: #b95783;
+    margin-bottom: 12px;
+}
+
+#hobbies .card p,
+#contact .card p {
+    line-height: 1.7;
+}
+
+/* CREATIVE CORNER */
+
+#creative .about-panel {
+    max-width: 850px;
+    margin: 30px auto;
+    line-height: 1.9;
+    text-align: center;
+}
+
+/* CONTACT SECTION */
+
+#contact > p:not(.eyebrow) {
+    max-width: 650px;
+    margin: 15px auto 25px;
+    line-height: 1.8;
+}
+
+#contact .actions {
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 25px 0 40px;
+}
+
+#contact .card a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #c45f8b;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+#contact .card a:hover {
+    color: #8f3c65;
+    text-decoration: underline;
+}
+
+/* OUR HOME - COMPOSTELA, CEBU */
+
+#contact .about-panel {
+    max-width: 850px;
+    margin: 55px auto 20px;
+    padding: 45px 25px;
+    border-radius: 28px;
+    background: linear-gradient(
+        135deg,
+        #fff0f6,
+        #ffe0ed,
+        #fff7fa
+    );
+    border: 1px solid #f2c4d8;
+    box-shadow: 0 12px 35px rgba(205, 120, 155, 0.14);
+}
+
+#contact .about-panel h2 {
+    color: #bd5c87;
+    margin: 8px 0;
+}
+
+#contact .about-panel p {
+    line-height: 1.8;
+    margin-top: 18px;
+}
+
+#contact .about-panel strong {
+    color: #a84872;
+    letter-spacing: 1px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+    #hobbies .cards,
+    #contact .cards {
+        grid-template-columns: 1fr;
+    }
+
+    #hobbies .card,
+    #contact .card {
+        padding: 23px;
+    }
+
+    #contact .about-panel {
+        padding: 32px 18px;
+    }
+}
 
 body {
     font-family: 'DM Sans', sans-serif;
