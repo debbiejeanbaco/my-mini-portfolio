@@ -17,6 +17,7 @@
     box-sizing: border-box;
     scroll-behavior: smooth;
 }
+
 /* =================================
    DEBBIE JEAN'S NEW PORTFOLIO SECTIONS
 ================================= */
@@ -821,15 +822,16 @@ body.magic-on .contact-section {
     50% { transform: translate(75px, -65px) rotate(15deg); }
 }
 
-/* WELCOME MESSAGE */
+/* WELCOME MESSAGE - CENTERED */
 
 .magic-greeting {
     position: fixed;
-    z-index: 504;
-    top: 14%;
-    left: 4%;
-    width: min(290px, 42%);
-    padding: 17px;
+    z-index: 520;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(90%, 390px);
+    padding: 22px;
     text-align: center;
     border: 1px solid #ffffffdd;
     border-radius: 23px;
@@ -837,14 +839,23 @@ body.magic-on .contact-section {
     backdrop-filter: blur(12px);
     box-shadow: 0 10px 35px #c85b8b20;
     pointer-events: none;
-    animation: greetingFloat 5s ease-in-out infinite;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity .8s ease, visibility .8s ease;
+}
+
+/* HIDE WELCOME MESSAGE */
+
+.magic-greeting.is-hidden {
+    opacity: 0;
+    visibility: hidden;
 }
 
 .magic-greeting span {
     color: var(--pink-deep);
-    font-size: 9px;
+    font-size: 10px;
     font-weight: 800;
-    letter-spacing: 1px;
+    letter-spacing: 1.3px;
 }
 
 .magic-greeting h2 {
@@ -860,21 +871,18 @@ body.magic-on .contact-section {
     line-height: 1.6;
 }
 
-@keyframes greetingFloat {
-    50% { transform: translateY(-9px); }
-}
-
-/* MUSIC CONTROLS */
+/* MUSIC CONTROLS - SMALL SIDE PANEL */
 
 .magic-controls {
     position: fixed;
     z-index: 510;
-    top: 14%;
-    right: 4%;
-    width: 195px;
-    padding: 17px;
+    top: 50%;
+    right: 18px;
+    transform: translateY(-50%);
+    width: 155px;
+    padding: 12px;
     border: 1px solid white;
-    border-radius: 22px;
+    border-radius: 17px;
     background: #fff8f2ed;
     backdrop-filter: blur(12px);
     box-shadow: 0 10px 30px #c85b8b20;
@@ -884,9 +892,9 @@ body.magic-on .contact-section {
 .magic-controls h3 {
     color: var(--pink-dark);
     font-family: 'Playfair Display', serif;
-    font-size: 14px;
+    font-size: 12px;
     text-align: center;
-    margin-bottom: 15px;
+    margin-bottom: 10px;
 }
 
 .control-row {
@@ -895,8 +903,8 @@ body.magic-on .contact-section {
     align-items: center;
     gap: 8px;
     color: var(--ink);
-    font-size: 11px;
-    margin-bottom: 12px;
+    font-size: 10px;
+    margin-bottom: 9px;
 }
 
 .control-row input {
@@ -906,12 +914,12 @@ body.magic-on .contact-section {
 .volume-control {
     display: block;
     color: var(--ink);
-    font-size: 11px;
+    font-size: 10px;
 }
 
 .volume-control span {
     display: block;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
 }
 
 .volume-control input {
@@ -1054,37 +1062,43 @@ body.magic-on .contact-section {
         padding: 20px;
     }
 
+    /* CENTERED WELCOME ON MOBILE */
+
     .magic-greeting {
-        top: 4%;
-        left: 3%;
-        width: 54%;
-        padding: 10px;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: min(88%, 340px);
+        padding: 16px;
     }
 
     .magic-greeting h2 {
-        font-size: 24px;
+        font-size: 27px;
     }
 
     .magic-greeting p {
         font-size: 10px;
     }
 
+    /* SMALL SIDE CONTROLS ON MOBILE */
+
     .magic-controls {
-        top: auto;
-        right: 3%;
-        bottom: 12%;
-        width: 145px;
-        padding: 10px;
+        top: 50%;
+        right: 8px;
+        bottom: auto;
+        transform: translateY(-50%);
+        width: 125px;
+        padding: 9px;
     }
 
     .magic-controls h3 {
-        font-size: 11px;
-        margin-bottom: 9px;
+        font-size: 10px;
+        margin-bottom: 8px;
     }
 
     .control-row,
     .volume-control {
-        font-size: 10px;
+        font-size: 9px;
     }
 
     .fairy-character {
@@ -1111,8 +1125,7 @@ body.magic-on .contact-section {
     .fairy-character,
     .fairy-image,
     .fairy-dust span,
-    .butterfly,
-    .magic-greeting {
+    .butterfly {
         animation-duration: 30s !important;
     }
 }
