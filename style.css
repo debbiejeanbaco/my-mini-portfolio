@@ -822,16 +822,16 @@ body.magic-on .contact-section {
     50% { transform: translate(75px, -65px) rotate(15deg); }
 }
 
-/* WELCOME MESSAGE - CENTERED */
+/* WELCOME MESSAGE */
 
 .magic-greeting {
     position: fixed;
-    z-index: 520;
-    top: 50%;
+    z-index: 504;
+    top: 14%;
     left: 50%;
-    transform: translate(-50%, -50%);
-    width: min(90%, 390px);
-    padding: 22px;
+    transform: translateX(-50%);
+    width: min(290px, 75%);
+    padding: 15px;
     text-align: center;
     border: 1px solid #ffffffdd;
     border-radius: 23px;
@@ -844,8 +844,6 @@ body.magic-on .contact-section {
     transition: opacity .8s ease, visibility .8s ease;
 }
 
-/* HIDE WELCOME MESSAGE */
-
 .magic-greeting.is-hidden {
     opacity: 0;
     visibility: hidden;
@@ -853,15 +851,15 @@ body.magic-on .contact-section {
 
 .magic-greeting span {
     color: var(--pink-deep);
-    font-size: 10px;
+    font-size: 9px;
     font-weight: 800;
-    letter-spacing: 1.3px;
+    letter-spacing: 1px;
 }
 
 .magic-greeting h2 {
     font-family: 'Great Vibes', cursive;
     color: var(--pink-dark);
-    font-size: 32px;
+    font-size: 29px;
     margin: 8px 0;
 }
 
@@ -871,16 +869,15 @@ body.magic-on .contact-section {
     line-height: 1.6;
 }
 
-/* MUSIC CONTROLS - SMALL SIDE PANEL */
+/* SMALL SIDE MUSIC CONTROLS */
 
 .magic-controls {
     position: fixed;
     z-index: 510;
-    top: 50%;
-    right: 18px;
-    transform: translateY(-50%);
-    width: 155px;
-    padding: 12px;
+    top: 14%;
+    right: 3%;
+    width: 135px;
+    padding: 11px;
     border: 1px solid white;
     border-radius: 17px;
     background: #fff8f2ed;
@@ -892,19 +889,19 @@ body.magic-on .contact-section {
 .magic-controls h3 {
     color: var(--pink-dark);
     font-family: 'Playfair Display', serif;
-    font-size: 12px;
+    font-size: 11px;
     text-align: center;
-    margin-bottom: 10px;
+    margin-bottom: 9px;
 }
 
 .control-row {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
     color: var(--ink);
-    font-size: 10px;
-    margin-bottom: 9px;
+    font-size: 9px;
+    margin-bottom: 8px;
 }
 
 .control-row input {
@@ -914,7 +911,7 @@ body.magic-on .contact-section {
 .volume-control {
     display: block;
     color: var(--ink);
-    font-size: 10px;
+    font-size: 9px;
 }
 
 .volume-control span {
@@ -1062,18 +1059,19 @@ body.magic-on .contact-section {
         padding: 20px;
     }
 
-    /* CENTERED WELCOME ON MOBILE */
+    /* WELCOME MESSAGE ON MOBILE */
 
     .magic-greeting {
-        top: 50%;
+        top: 12%;
         left: 50%;
-        transform: translate(-50%, -50%);
-        width: min(88%, 340px);
-        padding: 16px;
+        transform: translateX(-50%);
+        width: 65%;
+        max-width: 260px;
+        padding: 12px;
     }
 
     .magic-greeting h2 {
-        font-size: 27px;
+        font-size: 24px;
     }
 
     .magic-greeting p {
@@ -1083,17 +1081,17 @@ body.magic-on .contact-section {
     /* SMALL SIDE CONTROLS ON MOBILE */
 
     .magic-controls {
-        top: 50%;
-        right: 8px;
-        bottom: auto;
-        transform: translateY(-50%);
-        width: 125px;
-        padding: 9px;
+        top: auto;
+        right: 10px;
+        bottom: 13%;
+        width: 115px;
+        padding: 8px;
+        transform: none;
     }
 
     .magic-controls h3 {
         font-size: 10px;
-        margin-bottom: 8px;
+        margin-bottom: 7px;
     }
 
     .control-row,
@@ -1153,4 +1151,3 @@ body.magic-on .portrait-card {
     box-shadow: none;
     overflow: visible;
 }
-
